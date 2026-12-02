@@ -31,5 +31,20 @@
                 "name": "Cumhuriyet Bayramı"
             }
         ]
+    },
+
+    "2026-2027-2": {
+        "start": "2027-01-18",
+        "end": "2027-04-22",
+        "holidays": [
+            {
+                "date": "2027-04-23",
+                "name": "Ulusal Egemenlik ve Çocuk Bayramı"
+            },
+            {
+                "date": "2027-05-01",
+                "name": "Emek ve Dayanışma Günü"
+            }
+        ]
     }
 }
